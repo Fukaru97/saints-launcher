@@ -1,7 +1,7 @@
 {
   "keys": [
     { "key": "M9PPK6MLFF", "hwid": "DBD1-7534-CA6F-C04B", "active": true },
-    { "key": "3W6NRLHRNR", "hwid": "", "active": true },
+    { "key": "3W6NRLHRNR", "hwid": "", "active": false },
     { "key": "CRHW993XPP", "hwid": "", "active": true }
   ]
 }
